@@ -5,7 +5,7 @@ public pre-treatment transcriptomes. Methods are described in the accompanying a
 
 ## Scripts
 
-Run from the repository root, in order (or `Rscript run_all.R`):
+Run from the repository root, in order:
 
 | Script | Step |
 |---|---|
