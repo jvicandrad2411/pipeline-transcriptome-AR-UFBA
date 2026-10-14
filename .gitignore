@@ -47,3 +47,11 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Pipeline data and results (downloaded or generated; never committed)
+data/raw/
+data/processed/
+data/reference/*
+!data/reference/README.md
+results/
+Rplots.pdf
