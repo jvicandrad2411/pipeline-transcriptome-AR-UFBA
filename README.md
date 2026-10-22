@@ -16,6 +16,7 @@ Run from the repository root, in order:
 | `R/04_ml_arena_reduction.R` | Machine-learning models and panel reduction |
 | `R/05_external_preprocessing.R` | External cohorts: processing |
 | `R/06_external_validation.R` | External validation |
+| `R/07_spearman_correlation.R` | Spearman correlation among panel genes and with response |
 
 ## Data
 
